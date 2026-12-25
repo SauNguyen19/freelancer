@@ -1,23 +1,22 @@
-# Nguyen Ngoc Sau – Portfolio (Freelance & remote)
+# Nguyen Ngoc Sau – Portfolio
 
-Portfolio for freelance and remote projects: growth and performance marketing for companies entering or growing in Vietnam.
+Live site: https://saunguyen19.github.io
 
-Live site: https://saunguyen19.github.io/freelance/
+One site, two portfolios: one for full-time roles and one for freelance and remote clients. Each has its own content, and each comes in English and Vietnamese.
 
 | Audience | Link |
 |---|---|
-| Freelance and remote clients, English | https://saunguyen19.github.io/freelance/?lang=en |
-| Freelance and remote clients, Vietnamese | https://saunguyen19.github.io/freelance/?lang=vi |
+| Full-time roles, English | https://saunguyen19.github.io/?lang=en |
+| Full-time roles, Vietnamese | https://saunguyen19.github.io/?lang=vi |
+| Freelance and remote clients, English | https://saunguyen19.github.io/?view=freelance&lang=en |
+| Freelance and remote clients, Vietnamese | https://saunguyen19.github.io/?view=freelance&lang=vi |
 
-The page has an EN / VI switch, so either link can be changed to the other language on the page.
+**Full-time:** target roles (Performance / Growth Marketing Manager, Performance Marketing Operations Manager), management scope, how I run a marketing department, team building at Hy An.
 
-Full-time roles: see the separate portfolio at https://saunguyen19.github.io
+**Freelance:** services and packages, how a project runs, working arrangements, case studies focused on results.
 
-## Files
+The EN / VI switch on the page changes the language and keeps the visitor in the same version (full-time or freelance).
 
-- `index.html` – the whole site in one file: content, images and logos are embedded.
-- `.nojekyll` – tells GitHub Pages to serve the files as they are.
+**Concept demo:** [Jobcan Revenue](https://saunguyen19.github.io/jobcan-revenue/) is my own product idea for Jobcan, not a company project or an official Jobcan product. All demo data is simulated. It appears in both versions, and its files are in `jobcan-revenue/`.
 
-## Publish
-
-Repository name: `freelance` (under the `saunguyen19` account) · Settings → Pages → Deploy from a branch → `main` / root.
+Single-page site: portfolio content, images and logos are embedded in `index.html`; only the concept demo loads from its own folder.
